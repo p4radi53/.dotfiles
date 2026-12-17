@@ -1,4 +1,6 @@
 add_newline = false
+command_timeout = 1000
+format = "$directory$git_branch$cmd_duration$line_break$character"
 
 [aws]
 disabled = true
@@ -7,3 +9,9 @@ disabled = true
 detect_files = ["requirements.txt", "pyproject.toml", "Pipfile"]
 detect_extensions = ["py"]
 detect_folders = [".venv", "venv"]
+
+[scala]
+disabled = true
+
+[git_status]
+disabled = true

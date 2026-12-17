@@ -59,6 +59,8 @@ lazydotfiles() {
 # ZSH plugins
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /opt/homebrew/share/zsh-history-substring-search/zsh-history-substring-search.zsh
+bindkey '^[[A' history-substring-search-up
+bindkey '^[[B' history-substring-search-down
 # Dotfiles - run once!
 # dotfiles config --local status.showUntrackedFiles no
 # dotfiles config --local core.excludesFile "$HOME/.config/dotfiles-ignore"
