@@ -1,3 +1,4 @@
 theme = TokyoNight Night
 keybind = shift+enter=text:\x1b\r
 font-family = "FiraCode Nerd Font"
+macos-non-native-fullscreen = true
